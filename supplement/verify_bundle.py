@@ -440,7 +440,10 @@ def main():
         revision26 = verify_revision_20261126(data, positions, totals)
     rq2 = json.loads(subprocess.check_output([sys.executable, '-B', str(ROOT / 'housing_rq2/verify.py')], text=True))
     assert rq2['status'] == 'PASS'
-    print(json.dumps({'status': 'PASS', 'manifest_members': files, 'fixed_conditions': 1260,
+    mbe_controls = json.loads(subprocess.check_output(
+        [sys.executable, '-B', str(ROOT / 'revision_20261201/verify.py')], text=True))
+    assert mbe_controls['status'] == 'PASS'
+    print(json.dumps({'status': 'PASS', 'manifest_members': files, 'mbe_choice_controls': mbe_controls, 'fixed_conditions': 1260,
                       'paired_contrasts': 1792, 'revision_20261125': revision, 'revision_20261126': revision26,
                       'writer_comparison_rows': 16, 'component_change_medians': 4,
                       'mbe_neither_hit_no_context_strata': 2,

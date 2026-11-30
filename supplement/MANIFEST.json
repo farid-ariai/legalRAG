@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "date": "26 November 2026",
-  "base_date": "22 November 2026",
+  "date": "1 December 2026",
+  "base_date": "26 November 2026",
   "files": {
     "DATA_ACCESS.md": {
       "sha256": "82f4c15e9c821a2d920439e52504c8f881df4b1881fa505017db157b96adc64d",
       "bytes": 3613
     },
     "README.md": {
-      "sha256": "6366d1f3d371092382c6743349d6c4d4e6ffae788b3191187ec011a83f3a85c8",
-      "bytes": 13645
+      "sha256": "e7ca95fa7b5c455a54f07a274d36d5480179b3643e0065f21bc1d0f07c68b3c3",
+      "bytes": 13951
     },
     "datasets/housing_cohort.csv": {
       "sha256": "4ae4d6a57fbc78e7b8d5aaf262d021cae922422a11acbb3f70aa8521688cb95a",
@@ -299,6 +299,18 @@
       "sha256": "3c30370b47fd5df2042261d8a363673eaf477c3c28db445b198b6ccbe63509f0",
       "bytes": 3320
     },
+    "revision_20261201/correctness.npz": {
+      "sha256": "0378d6ad2567f80606212ea7b02866d5bfe110ae623390dd503bd309f5035e5d",
+      "bytes": 8007
+    },
+    "revision_20261201/table.md": {
+      "sha256": "0a0665356d8fb42485bfca97dbd11bc3b0603abb8d6f93023a130f8182cd6820",
+      "bytes": 2318
+    },
+    "revision_20261201/verify.py": {
+      "sha256": "13bbe593a0a8e482847a4bdeef3b3f8e86f0547ebd0e3323f9d08c100b2f0bad",
+      "bytes": 4376
+    },
     "statistics/all_fixed_stage_accuracy.csv": {
       "sha256": "560f4fdf7d6dde9e26e3c3877c122ecb14caa352bb8f6ffe540af81a87c08b83",
       "bytes": 106719
@@ -336,8 +348,8 @@
       "bytes": 394569
     },
     "verify_bundle.py": {
-      "sha256": "67bb418c3fce9d599610d3f959d6234bffc2b19cb2b173265908ccd6bf0e07a5",
-      "bytes": 26548
+      "sha256": "b56dac258ed54608709d2448d3caff28a9299f20e73efb02d10711692aa29068",
+      "bytes": 26771
     }
   }
 }
